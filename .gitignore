@@ -1,0 +1,5 @@
+# Local editable design sources & build scripts
+/design/
+
+# macOS metadata
+.DS_Store
