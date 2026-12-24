@@ -14,13 +14,13 @@
 
 <p>
   <a href="https://charmingreel.app" target="_blank">
-    <img src="https://img.shields.io/badge/官方网站-charmingreel.app-F4B563?style=for-the-badge&logo=googlechrome&logoColor=0B111E" alt="Official Website" />
+    <img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99-charmingreel.app-F4B563?style=for-the-badge&logo=googlechrome&logoColor=0B111E" alt="Official Website" />
   </a>
   <a href="https://github.com/CharmingCheung/CharmingReel_Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/CharmingCheung/CharmingReel_Releases?style=for-the-badge&label=最新版本&color=22D3EE&logo=android&logoColor=0B111E" alt="Latest Release" />
+    <img src="https://img.shields.io/github/v/release/CharmingCheung/CharmingReel_Releases?style=for-the-badge&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=22D3EE&logo=android&logoColor=0B111E" alt="Latest Release" />
   </a>
   <a href="https://github.com/CharmingCheung/CharmingReel_Releases/releases">
-    <img src="https://img.shields.io/github/downloads/CharmingCheung/CharmingReel_Releases/total?style=for-the-badge&label=累计下载&color=34D399" alt="Total Downloads" />
+    <img src="https://img.shields.io/github/downloads/CharmingCheung/CharmingReel_Releases/total?style=for-the-badge&label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&color=34D399" alt="Total Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-111A2E?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android 7.0+" />
 </p>
